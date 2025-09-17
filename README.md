@@ -13,7 +13,7 @@ starting with the classic **Blink** sketch and adding external LEDs.
 
 ## 🔹 Test Cases
 
-| Test Case ID | Description | Steps | Expected Result | Status
+| Test Case ID | Description | Steps | Expected Result | 
 |--------------|-------------|-------|-----------------|
 | TC-01 | Connect a single LED | Connect LED with a 220Ω resistor to pin 13 and GND | LED lights up solid red |
 | TC-02 | Upload Blink sketch | Upload Blink code to pin 13 | LED and onboard LED blink every 1s |
